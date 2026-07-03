@@ -20,6 +20,7 @@ function Navbar(props) {
           >
             <span className="navbar-toggler-icon"></span>
             <span>my code</span>
+            <span>your code</span>
           </button>
           <div className="collapse navbar-collapse" id="navbarSupportedContent">
             <ul className="navbar-nav me-auto mb-2 mb-lg-0">

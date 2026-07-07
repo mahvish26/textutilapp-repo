@@ -19,9 +19,7 @@ function Navbar(props) {
             aria-label="Toggle navigation"
           >
             <span className="navbar-toggler-icon"></span>
-            <span>my code</span>
-            <span>your code</span>
-            <span>zubair code</span>
+            <p>This is a simple navbar and I am practising and this is not in main</p>
           </button>
           <div className="collapse navbar-collapse" id="navbarSupportedContent">
             <ul className="navbar-nav me-auto mb-2 mb-lg-0">
